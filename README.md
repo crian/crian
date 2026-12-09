@@ -30,6 +30,11 @@ I build immutable images, small GNOME / Noctalia tools and distro packages.
 ### 🔄 Recently active
 
 <!-- RECENT:START -->
+- [**umbriel-repo**](https://github.com/crian/umbriel-repo) — Arch Linux repository for umbriel-git and xdg-desktop-portal-umbriel-git
+- [**noctalia-layout-workspaces**](https://github.com/crian/noctalia-layout-workspaces) — Noctalia bar widget: workspace numbers with the active layout glyph (Hyprland and Umbriel).
+- [**noctalia-screenshot-menu**](https://github.com/crian/noctalia-screenshot-menu) — Noctalia plugin source: a tile-based screenshot chooser panel.
+- [**noctalia-ampere**](https://github.com/crian/noctalia-ampere) — Battery levels for wireless mice and keyboards in the Noctalia bar.
+- [**ampere**](https://github.com/crian/ampere) — Battery level of wireless mice and keyboards in the GNOME top bar (UPower + optional companion service for Lamzu/MCHOSE/ATK)
 <!-- RECENT:END -->
 
 ### 🧰 Daily drivers
