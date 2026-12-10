@@ -32,7 +32,7 @@
 <line x1="450.0" y1="324" x2="450.0" y2="416" stroke="#292e42"/>
 <text x="472.0" y="350" class="eyebrow" fill="#565f89">FOLLOWERS</text><text x="472.0" y="384" class="stat" fill="#bb9af7">18</text><text x="472.0" y="403" class="small" fill="#565f89">On GitHub</text>
 <line x1="651.0" y1="324" x2="651.0" y2="416" stroke="#292e42"/>
-<text x="673.0" y="350" class="eyebrow" fill="#565f89">CONTRIBUTIONS</text><text x="673.0" y="384" class="stat" fill="#9ece6a">413</text><text x="673.0" y="403" class="small" fill="#565f89">Last 12 months</text>
+<text x="673.0" y="350" class="eyebrow" fill="#565f89">CONTRIBUTIONS</text><text x="673.0" y="384" class="stat" fill="#9ece6a">414</text><text x="673.0" y="403" class="small" fill="#565f89">Last 12 months</text>
 <text x="48" y="466" class="eyebrow" fill="#565f89">WHAT I WORK ON</text><line x1="176.79999999999998" y1="462" x2="852" y2="462" stroke="#292e42"/>
 <text x="48" y="516" class="lead" xml:space="preserve"><tspan fill="#c0caf5" font-weight="400">My</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">work</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">centers</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">on</tspan><tspan> </tspan><tspan fill="#7aa2f7" font-weight="700">Linux</tspan></text>
 <text x="48" y="550" class="lead" xml:space="preserve"><tspan fill="#7aa2f7" font-weight="700">desktop</tspan><tspan> </tspan><tspan fill="#7aa2f7" font-weight="700">tooling</tspan><tspan fill="#c0caf5" font-weight="400">:</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">Noctalia</tspan></text>
