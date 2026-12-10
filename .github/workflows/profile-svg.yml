@@ -1,6 +1,10 @@
-name: Stats SVG
+name: Profile SVG
 
 on:
+  push:
+    paths:
+      - ".github/profile/**"
+      - ".github/scripts/gen-profile.py"
   schedule:
     - cron: "15 3 * * *"
   workflow_dispatch:
@@ -8,28 +12,24 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: profile-assets
-  cancel-in-progress: false
-
 jobs:
-  stats:
+  profile:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
-      - name: Generate assets/stats.svg
+      - name: Generate profile.svg
         env:
-          # Public data only; for private contributions add a STATS_TOKEN secret.
+          # Enough for public data. For private contributions, add a PROFILE_TOKEN
+          # secret and use ${{ secrets.PROFILE_TOKEN }} here.
           GH_TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
-        run: python3 .github/scripts/gen-stats.py
+        run: python3 .github/scripts/gen-profile.py
       - name: Commit if changed
         run: |
-          git add assets/stats.svg
+          git add profile.svg
           git diff --cached --quiet && exit 0
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: update stats svg"
+          git commit -m "chore: update profile svg"
           git pull --rebase
           git push

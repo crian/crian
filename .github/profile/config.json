@@ -1,0 +1,37 @@
+{
+  "username": "crian",
+  "eyebrow": "CRIAN",
+  "headline": [
+    "Small tools for",
+    "the Linux desktop."
+  ],
+  "subtitle": "Plugins, packaging & tinkering",
+  "bio": "I build plugins and small utilities for the Linux desktop, and package software for Arch and Fedora.",
+  "role": "LINUX · TOOLING",
+  "focus": [
+    [
+      "My work centers on ",
+      false
+    ],
+    [
+      "Linux desktop tooling",
+      true
+    ],
+    [
+      ": Noctalia plugins, small utilities, and packages for Arch and Fedora.",
+      false
+    ]
+  ],
+  "stack": [
+    "Arch",
+    "Fedora",
+    "Wayland",
+    "Noctalia",
+    "AUR",
+    "COPR"
+  ],
+  "recent_count": 4,
+  "exclude": [
+    "crian"
+  ]
+}
