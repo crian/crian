@@ -28,11 +28,11 @@
 <line x1="48" y1="324" x2="852" y2="324" stroke="#292e42"/><line x1="48" y1="416" x2="852" y2="416" stroke="#292e42"/>
 <text x="48.0" y="350" class="eyebrow" fill="#565f89">PUBLIC REPOS</text><text x="48.0" y="384" class="stat" fill="#7aa2f7">20</text><text x="48.0" y="403" class="small" fill="#565f89">Open-source projects</text>
 <line x1="249.0" y1="324" x2="249.0" y2="416" stroke="#292e42"/>
-<text x="271.0" y="350" class="eyebrow" fill="#565f89">STARS EARNED</text><text x="271.0" y="384" class="stat" fill="#e0af68">99</text><text x="271.0" y="403" class="small" fill="#565f89">Across owned repos</text>
+<text x="271.0" y="350" class="eyebrow" fill="#565f89">STARS EARNED</text><text x="271.0" y="384" class="stat" fill="#e0af68">100</text><text x="271.0" y="403" class="small" fill="#565f89">Across owned repos</text>
 <line x1="450.0" y1="324" x2="450.0" y2="416" stroke="#292e42"/>
 <text x="472.0" y="350" class="eyebrow" fill="#565f89">FOLLOWERS</text><text x="472.0" y="384" class="stat" fill="#bb9af7">18</text><text x="472.0" y="403" class="small" fill="#565f89">On GitHub</text>
 <line x1="651.0" y1="324" x2="651.0" y2="416" stroke="#292e42"/>
-<text x="673.0" y="350" class="eyebrow" fill="#565f89">CONTRIBUTIONS</text><text x="673.0" y="384" class="stat" fill="#9ece6a">421</text><text x="673.0" y="403" class="small" fill="#565f89">Last 12 months</text>
+<text x="673.0" y="350" class="eyebrow" fill="#565f89">CONTRIBUTIONS</text><text x="673.0" y="384" class="stat" fill="#9ece6a">424</text><text x="673.0" y="403" class="small" fill="#565f89">Last 12 months</text>
 <text x="48" y="466" class="eyebrow" fill="#565f89">WHAT I WORK ON</text><line x1="176.79999999999998" y1="462" x2="852" y2="462" stroke="#292e42"/>
 <text x="48" y="516" class="lead" xml:space="preserve"><tspan fill="#c0caf5" font-weight="400">My</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">work</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">centers</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">on</tspan><tspan> </tspan><tspan fill="#7aa2f7" font-weight="700">Linux</tspan></text>
 <text x="48" y="550" class="lead" xml:space="preserve"><tspan fill="#7aa2f7" font-weight="700">desktop</tspan><tspan> </tspan><tspan fill="#7aa2f7" font-weight="700">tooling</tspan><tspan fill="#c0caf5" font-weight="400">:</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">Noctalia</tspan></text>
@@ -48,16 +48,16 @@
 <text x="48" y="708" class="eyebrow" fill="#565f89">RECENTLY ACTIVE</text><line x1="185.0" y1="704" x2="852" y2="704" stroke="#292e42"/>
 <rect x="48.0" y="730" width="394.0" height="150" rx="12" fill="#16161e" stroke="#292e42"/>
 <text x="70.0" y="760" class="eyebrow" fill="#bb9af7">PUSHED 2026-12-12</text>
-<text x="420.0" y="760" class="small" text-anchor="end" fill="#565f89">★ 0</text>
-<text x="70.0" y="790" class="card-t" fill="#c0caf5">kist</text>
-<text x="70.0" y="814" class="small" fill="#a9b1d6">Minimalist, single-binary Rust dotfile manager</text>
-<circle cx="75.0" cy="859" r="4" fill="#7dcfff"/><text x="86.0" y="864" class="chip" fill="#a9b1d6">Rust</text>
+<text x="420.0" y="760" class="small" text-anchor="end" fill="#565f89">★ 57</text>
+<text x="70.0" y="790" class="card-t" fill="#c0caf5">dotfiles</text>
+<text x="70.0" y="814" class="small" fill="#a9b1d6">Just my messy dotfiles</text>
+<circle cx="75.0" cy="859" r="4" fill="#7dcfff"/><text x="86.0" y="864" class="chip" fill="#a9b1d6">Shell</text>
 <rect x="458.0" y="730" width="394.0" height="150" rx="12" fill="#16161e" stroke="#292e42"/>
 <text x="480.0" y="760" class="eyebrow" fill="#bb9af7">PUSHED 2026-12-12</text>
-<text x="830.0" y="760" class="small" text-anchor="end" fill="#565f89">★ 57</text>
-<text x="480.0" y="790" class="card-t" fill="#c0caf5">dotfiles</text>
-<text x="480.0" y="814" class="small" fill="#a9b1d6">Just my messy dotfiles</text>
-<circle cx="485.0" cy="859" r="4" fill="#7dcfff"/><text x="496.0" y="864" class="chip" fill="#a9b1d6">Shell</text>
+<text x="830.0" y="760" class="small" text-anchor="end" fill="#565f89">★ 0</text>
+<text x="480.0" y="790" class="card-t" fill="#c0caf5">kist</text>
+<text x="480.0" y="814" class="small" fill="#a9b1d6">Minimalist, single-binary Rust dotfile manager</text>
+<circle cx="485.0" cy="859" r="4" fill="#7dcfff"/><text x="496.0" y="864" class="chip" fill="#a9b1d6">Rust</text>
 <rect x="48.0" y="896" width="394.0" height="150" rx="12" fill="#16161e" stroke="#292e42"/>
 <text x="70.0" y="926" class="eyebrow" fill="#bb9af7">PUSHED 2026-12-09</text>
 <text x="420.0" y="926" class="small" text-anchor="end" fill="#565f89">★ 0</text>
