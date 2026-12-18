@@ -20,7 +20,7 @@
 <text x="48" y="184" class="out" fill="#7aa2f7">› Plugins, packaging &amp; tinkering</text>
 <text x="48" y="208" class="out" fill="#a9b1d6">I build plugins and small utilities for the Linux desktop, and package software for Arch and</text>
 <text x="48" y="227" class="out" fill="#a9b1d6">Fedora.</text>
-<circle cx="814" cy="100" r="36" fill="#16161e"/><text x="814" y="110" text-anchor="middle" class="initial" fill="#7aa2f7">C</text>
+<clipPath id="av"><circle cx="814" cy="100" r="36"/></clipPath><image href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAKAAoAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APNaKKK3JCiiigAoorW0Tw3qniCbZYWxZAcNM/yov1P9BzQBk1oaToepa5ceTp9q8zD7zDhV+rHgV6jo3ws0u0VZNUle8m6lFJSMflyfz/Cu4tbS2sbdbe0gjghX7qRqFAqHPsOx5fZ/CK6khDXmqxQyH+CKEyAfiSP5VDefCTUY1Js9Rtp8dpFMZP5Zr1yip5mFj591Dwb4g0wkz6ZMyD+OEeYP/Hc4/GsR0aNyjqVYdQwwRX07VO/0rT9Uj8u+s4Lhe3mICR9D1FNTCx82UV7Jqfws0a6R2sJZ7OU/dG7eg/A8/rXl2u6DfeHr82l7GATyki8q49QatSTAzKKKKYgooooAKKKKACiiigAooooA6rwN4XXxHqrNcg/YbfBlwcbyei/pz/8AXr3C3tobS3S3t4kihjGFRBgAfSuQ+GVotv4UjmxhriR5Cfx2/wDstdpWUndlBRRRUgFFFFABRRRQAVz/AIw8Pp4h0KWAKv2mP54HPZh2+h6V0FBGRigD5hdGjdkdSrKcEHqDSV1PxA0z+zvFc7quI7oCZcep4b9QT+NctW6dyQooooAKKKKACiiigAooooA958B4HhHTgP8Ankf/AEI101cZ8N7sT+E7VO8EjxN+e4fowrs6xe5QUUUUgCiiigAooooAKKKQ9DQB5N8WMfbdNPfZJ/MV51XoXxWz/aGm+nlP/MV57WsdhMKKKKoQUUUUAFFFS2xiW4QzjMfegBscMkxxHGzfQVbTSblvvBU+p/wrUjuI3UCEptHQLSkk9STWigirG14X1yXwzp81ssaTmSXzAS2ApwB079BWrL8QtUf7iW0Y9kJP6muOJAGTXZeD9EsLyYyXUYuD5YdVb7o59O/41nVlTpq7RcYczsisPGPiC6fZDcOzf3YoFJ/lVlLzxlOMqt8PrEE/mBXoEMENvGI4YkjQdFRQB+QqSuR4vtFG6oLqzgAvjU85uvxkT/Gl/wCK1X/n5/76Q/1rvqKn63Lsh+wicD9t8axfw3J/7Yo39Kb/AMJJ4rt+ZreYgd3tCB+gFegUU/rfeKD2C7nAJ8QdTibbPbWxI6gqyn+dXoPiKjcT6eR6mOXP6Ef1rrpIY5l2yxo6+jKCK53XvDmnT2qeRZwwzPIqh4024zxnirWJpveJDoNbM4rx5qFt4ggsprJJfNgLh0dQDtOPf2/WuCrvPFekJ4YitpEumnM2QEZcHIxz9Oa4RmLMWPUnJroTi1eJzyjyuzEooopkhRRRQAUUUUAHTpUq3My9JX/PNRUUAdV4KS21TxAtpqbb4miYoh43uMcZHtk/hXqOl6VBp2ryLax+XAsAwuScEt7/AO6a8V0BzH4i0xwcYuosn23DNfQUaAZbHJ6muPFN33OuhqiSiiiuQ6QoopQMnAoASiiigAqK4j82LHcMGH4HNS0UAeLfEe5lm8VvC5PlwRIqDtyMk/mf0rka6r4iMD4xuAP4Y4wf++a5WvUpfAjzqnxMKKKKsgKKKKACiiigAooooAdFI0MqSocOjBlPuK+iNIv49U0q2vYvuTRh8eh7j8DkfhXzrXo3wr1Rxd3emSSMY2jEsSk8KQcNj65H5Vz4mF437G9CVpW7nqNFFFcB2hT4+pplSJ92gBjDDUlPk7UygApGOFJpazdeuWs9Cv7hDh4reR1PuFOP1ppXdhN2Vzw7xJqA1TxFfXi/ceTC/wC6vyj9AKy6KK9VKysea3d3CiiimIKKKKACiiigAooooAK3PB9//Z/iuwlY4R5PKb6N8v8AMg/hWHSqxVgykgg5BHalJXVhp2dz6URsjB606sXw7qy6zolrfKRvZcSAdnHDD862gcjNeU1Z2Z6Sd1cKlGMcVFQCR0pDJTjvUXegknrRQAVz3jKYR+E9TcngwlfzIH9a6BjhSa4L4mamlvocWnhv3t1ICV/2F5/ntq6avNIzqO0WeTUUUV6h54UUUUAFFFFABRRRQAUUUUAFFPjjMjYHA7mrun6el3qlraySbUmmSMt/dBIGf1obsB1/wvub8ahdW0cbPYMm+Ru0b9j9T0x7e1eqxnjHpVWw0y00nT0tLKFYoU7DqT6k9zUyvtcZ715lSanK6PQpx5FZk9FAORmiszQKKKKAGSHjFeUfEPR75NV/tK4YSWkuI4mX/lngfdI/M+/Nepltzmuf8exCTwbdNjmNo2H/AH0B/WtaMuWaMqseaLPFHgZeRyKiq+vK4prIM8gEV6RwFKirTW6MMqcVC8Lp1GR6igCOiiigAooAz0qWKPdy3SgBscTSHjgetWlhRVxgE+ppUwBgDFPpAMjUKvAxSnKsGUkEdx2pcc0p5FAHs/hPXk17RUdnBu4gEnXvns30PX861ZBlfcV4loWtXGgaql3D8y/dkjzw69xXs9hqFtqllHeWr74ZBkeo9QfcVwVqfI7rY7aVTmVnuWIZeMGp9y+tU3UocjpQJG9qxsa3Le9fWmSSgLxVfzW9qaSWPPNFguTJ93J71j+Nsf8ACG6hn+6n/oa1sgYAFcz8RLxYPCpgLfPcyIgHsDuP8h+dXTV5ombtFnkqdKdTV+7Tq9I88TFLRRQIjeFH5xg+oqrJG0Z56djV6kZQy4I4oGAUKMAACggGlooEMKkcinA5GaWigYUU1jgg04HNAhCMitbQPEl74euCYf3lu5zJAx4b3HofesqkIB60mk1ZjTad0e0aN4l03XYwLeULNjLQScOP8R7itNov7teBqXicPGxVlOQynBBrp9K8fatYYjuSt7EO0vD/APfX+Oa5Z4d7xOqNdfaPU/Lb0pyRkHLVyVv8SNJkQefb3UL9wFDD88/0pt38SdMjjP2W2uZpOwYBF/PJP6Vj7KfY09pDudjNNHbwvNM6xxoNzMxwAK8c8V+IG8QatvjJFpCNkCn07t9T/LFRa14l1LXXIuJdkGcrBHwg+vqfrWSq4+tdVGjyavc56tXm0Ww4cCiiitzAKKKKACiiigD/2Q==" x="778" y="64" width="72" height="72" clip-path="url(#av)"/>
 <circle cx="814" cy="100" r="36" fill="none" stroke="#3b4261" stroke-width="2"/>
 <text x="762" y="104" text-anchor="end" class="label" fill="#565f89">LINUX · TOOLING</text>
 <text x="48" y="265" class="cmd" xml:space="preserve"><tspan fill="#565f89">$ </tspan><tspan fill="#a9b1d6">cat focus.txt</tspan></text>
@@ -28,57 +28,57 @@
 <text x="48" y="309" class="out" xml:space="preserve"><tspan fill="#c0caf5" font-weight="400">for</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">Arch</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">and</tspan><tspan> </tspan><tspan fill="#c0caf5" font-weight="400">Fedora.</tspan></text>
 <text x="48" y="335" class="out" xml:space="preserve"><tspan class="label" fill="#565f89">stack</tspan><tspan fill="#a9b1d6">  Arch · Fedora · Wayland · Noctalia · AUR · COPR</tspan></text>
 <text x="48" y="369" class="cmd" xml:space="preserve"><tspan fill="#565f89">$ </tspan><tspan fill="#a9b1d6">stats --summary</tspan></text>
-<text x="48" y="399" class="small" fill="#565f89">repos</text><text x="190" y="399" text-anchor="end" class="val" fill="#7aa2f7">24</text><text x="202" y="399" class="tiny" fill="#565f89">public</text>
-<text x="48" y="425" class="small" fill="#565f89">stars</text><text x="190" y="425" text-anchor="end" class="val" fill="#e0af68">18</text><text x="202" y="425" class="tiny" fill="#565f89">earned</text>
-<text x="48" y="451" class="small" fill="#565f89">followers</text><text x="190" y="451" text-anchor="end" class="val" fill="#bb9af7">12</text><text x="202" y="451" class="tiny" fill="#565f89">followers</text>
-<text x="48" y="477" class="small" fill="#565f89">contribs</text><text x="190" y="477" text-anchor="end" class="val" fill="#9ece6a">640</text><text x="202" y="477" class="tiny" fill="#565f89">12 months</text>
+<text x="48" y="399" class="small" fill="#565f89">repos</text><text x="190" y="399" text-anchor="end" class="val" fill="#7aa2f7">20</text><text x="202" y="399" class="tiny" fill="#565f89">public</text>
+<text x="48" y="425" class="small" fill="#565f89">stars</text><text x="190" y="425" text-anchor="end" class="val" fill="#e0af68">100</text><text x="202" y="425" class="tiny" fill="#565f89">earned</text>
+<text x="48" y="451" class="small" fill="#565f89">followers</text><text x="190" y="451" text-anchor="end" class="val" fill="#bb9af7">18</text><text x="202" y="451" class="tiny" fill="#565f89">followers</text>
+<text x="48" y="477" class="small" fill="#565f89">contribs</text><text x="190" y="477" text-anchor="end" class="val" fill="#9ece6a">475</text><text x="202" y="477" class="tiny" fill="#565f89">12 months</text>
 <text x="48" y="513" class="cmd" xml:space="preserve"><tspan fill="#565f89">$ </tspan><tspan fill="#a9b1d6">ls -lt ~/repos/</tspan></text>
 <text x="852" y="513" text-anchor="end" class="tiny" fill="#565f89">last 4 pushed</text>
-<line x1="64" y1="543" x2="64" y2="701" stroke="#3b4261" stroke-width="2"/>
+<line x1="64" y1="543" x2="64" y2="684" stroke="#3b4261" stroke-width="2"/>
 <circle cx="64" cy="543" r="4" fill="#7aa2f7" stroke="#1a1b26" stroke-width="2"/>
 <text x="84" y="547" class="tiny" fill="#565f89">2026-12-17</text>
-<text x="190" y="547" class="repo" fill="#c0caf5">umbriel-repo</text>
-<text x="852" y="547" text-anchor="end" class="small" fill="#e0af68">★ 3</text>
+<text x="190" y="547" class="repo" fill="#c0caf5">arch-repo</text>
+<text x="852" y="547" text-anchor="end" class="small" fill="#e0af68">★ 0</text>
 <text x="790" y="547" text-anchor="end" class="small" xml:space="preserve"><tspan fill="#7dcfff">●</tspan><tspan fill="#a9b1d6"> Shell</tspan></text>
-<text x="190" y="566" class="desc" fill="#a9b1d6">Arch Linux repository for umbriel-git and xdg-desktop-portal-umbriel-git</text>
+<text x="190" y="566" class="desc" fill="#a9b1d6">Personal Arch Linux package repository [crian]</text>
 <circle cx="64" cy="590" r="4" fill="#7aa2f7" stroke="#1a1b26" stroke-width="2"/>
-<text x="84" y="594" class="tiny" fill="#565f89">2026-12-17</text>
-<text x="190" y="594" class="repo" fill="#c0caf5">noctalia-layout-workspaces</text>
-<text x="852" y="594" text-anchor="end" class="small" fill="#e0af68">★ 2</text>
-<text x="790" y="594" text-anchor="end" class="small" xml:space="preserve"><tspan fill="#7dcfff">●</tspan><tspan fill="#a9b1d6"> Luau</tspan></text>
-<text x="190" y="613" class="desc" fill="#a9b1d6">Noctalia bar widget: workspace numbers with the active layout glyph (Hyprland and</text>
-<text x="190" y="630" class="desc" fill="#a9b1d6">Umbriel).</text>
-<circle cx="64" cy="654" r="4" fill="#7aa2f7" stroke="#1a1b26" stroke-width="2"/>
-<text x="84" y="658" class="tiny" fill="#565f89">2026-12-17</text>
-<text x="190" y="658" class="repo" fill="#c0caf5">noctalia-screenshot-menu</text>
-<text x="852" y="658" text-anchor="end" class="small" fill="#e0af68">★ 5</text>
-<text x="790" y="658" text-anchor="end" class="small" xml:space="preserve"><tspan fill="#7dcfff">●</tspan><tspan fill="#a9b1d6"> Luau</tspan></text>
-<text x="190" y="677" class="desc" fill="#a9b1d6">Noctalia plugin source: a tile-based screenshot chooser panel.</text>
-<circle cx="64" cy="701" r="4" fill="#7aa2f7" stroke="#1a1b26" stroke-width="2"/>
-<text x="84" y="705" class="tiny" fill="#565f89">2026-12-17</text>
-<text x="190" y="705" class="repo" fill="#c0caf5">noctalia-ampere</text>
-<text x="852" y="705" text-anchor="end" class="small" fill="#e0af68">★ 1</text>
-<text x="790" y="705" text-anchor="end" class="small" xml:space="preserve"><tspan fill="#7dcfff">●</tspan><tspan fill="#a9b1d6"> Luau</tspan></text>
-<text x="190" y="724" class="desc" fill="#a9b1d6">Battery levels for wireless mice and keyboards in the Noctalia bar.</text>
+<text x="84" y="594" class="tiny" fill="#565f89">2026-12-16</text>
+<text x="190" y="594" class="repo" fill="#c0caf5">dotfiles</text>
+<text x="852" y="594" text-anchor="end" class="small" fill="#e0af68">★ 57</text>
+<text x="790" y="594" text-anchor="end" class="small" xml:space="preserve"><tspan fill="#7dcfff">●</tspan><tspan fill="#a9b1d6"> Shell</tspan></text>
+<text x="190" y="613" class="desc" fill="#a9b1d6">Just my messy dotfiles</text>
+<circle cx="64" cy="637" r="4" fill="#7aa2f7" stroke="#1a1b26" stroke-width="2"/>
+<text x="84" y="641" class="tiny" fill="#565f89">2026-12-15</text>
+<text x="190" y="641" class="repo" fill="#c0caf5">kist</text>
+<text x="852" y="641" text-anchor="end" class="small" fill="#e0af68">★ 0</text>
+<text x="790" y="641" text-anchor="end" class="small" xml:space="preserve"><tspan fill="#7dcfff">●</tspan><tspan fill="#a9b1d6"> Rust</tspan></text>
+<text x="190" y="660" class="desc" fill="#a9b1d6">Minimalist, single-binary Rust dotfile manager</text>
+<circle cx="64" cy="684" r="4" fill="#7aa2f7" stroke="#1a1b26" stroke-width="2"/>
+<text x="84" y="688" class="tiny" fill="#565f89">2026-12-07</text>
+<text x="190" y="688" class="repo" fill="#c0caf5">noctalia-layout-workspaces</text>
+<text x="852" y="688" text-anchor="end" class="small" fill="#e0af68">★ 0</text>
+<text x="790" y="688" text-anchor="end" class="small" xml:space="preserve"><tspan fill="#7dcfff">●</tspan><tspan fill="#a9b1d6"> Luau</tspan></text>
+<text x="190" y="707" class="desc" fill="#a9b1d6">Noctalia bar widget: workspace numbers with the active layout glyph (Hyprland and</text>
+<text x="190" y="724" class="desc" fill="#a9b1d6">Umbriel).</text>
 <text x="48" y="764" class="cmd" xml:space="preserve"><tspan fill="#565f89">$ </tspan><tspan fill="#a9b1d6">langs --weighted</tspan></text>
 <text x="852" y="764" text-anchor="end" class="tiny" fill="#565f89">contribution-weighted</text>
 <clipPath id="bar"><rect x="48" y="784" width="804" height="14" rx="4"/></clipPath>
-<g clip-path="url(#bar)"><rect x="48" y="784" width="321" height="14" fill="#7aa2f7"/><rect x="369" y="784" width="201" height="14" fill="#bb9af7"/><rect x="570" y="784" width="120" height="14" fill="#7dcfff"/><rect x="690" y="784" width="96" height="14" fill="#9ece6a"/><rect x="786" y="784" width="66" height="14" fill="#ff9e64"/></g>
+<g clip-path="url(#bar)"><rect x="48" y="784" width="441" height="14" fill="#7aa2f7"/><rect x="489" y="784" width="174" height="14" fill="#bb9af7"/><rect x="663" y="784" width="106" height="14" fill="#7dcfff"/><rect x="769" y="784" width="61" height="14" fill="#9ece6a"/><rect x="830" y="784" width="22" height="14" fill="#ff9e64"/></g>
 <rect x="48" y="814" width="9" height="9" rx="2" fill="#7aa2f7"/>
-<text x="64" y="823" class="small" font-weight="700" fill="#c0caf5">Shell</text>
-<text x="156" y="823" class="small" fill="#565f89">40%</text>
+<text x="64" y="823" class="small" font-weight="700" fill="#c0caf5">Python</text>
+<text x="156" y="823" class="small" fill="#565f89">55%</text>
 <rect x="316" y="814" width="9" height="9" rx="2" fill="#bb9af7"/>
-<text x="332" y="823" class="small" font-weight="700" fill="#c0caf5">Python</text>
-<text x="424" y="823" class="small" fill="#565f89">25%</text>
+<text x="332" y="823" class="small" font-weight="700" fill="#c0caf5">Rust</text>
+<text x="424" y="823" class="small" fill="#565f89">22%</text>
 <rect x="584" y="814" width="9" height="9" rx="2" fill="#7dcfff"/>
-<text x="600" y="823" class="small" font-weight="700" fill="#c0caf5">Luau</text>
-<text x="692" y="823" class="small" fill="#565f89">15%</text>
+<text x="600" y="823" class="small" font-weight="700" fill="#c0caf5">Shell</text>
+<text x="692" y="823" class="small" fill="#565f89">13%</text>
 <rect x="48" y="838" width="9" height="9" rx="2" fill="#9ece6a"/>
-<text x="64" y="847" class="small" font-weight="700" fill="#c0caf5">Rust</text>
-<text x="156" y="847" class="small" fill="#565f89">12%</text>
+<text x="64" y="847" class="small" font-weight="700" fill="#c0caf5">Luau</text>
+<text x="156" y="847" class="small" fill="#565f89">8%</text>
 <rect x="316" y="838" width="9" height="9" rx="2" fill="#ff9e64"/>
-<text x="332" y="847" class="small" font-weight="700" fill="#c0caf5">Nix</text>
-<text x="424" y="847" class="small" fill="#565f89">8%</text>
+<text x="332" y="847" class="small" font-weight="700" fill="#c0caf5">C</text>
+<text x="424" y="847" class="small" fill="#565f89">2%</text>
 <text x="48" y="887" class="prompt" xml:space="preserve"><tspan fill="#9ece6a">crian@git</tspan><tspan fill="#7aa2f7"> ~ </tspan><tspan fill="#565f89">$ </tspan></text>
 <rect x="176" y="873" width="9" height="17" fill="#7aa2f7"/>
 </svg>
