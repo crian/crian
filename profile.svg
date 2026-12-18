@@ -31,7 +31,7 @@
 <text x="48" y="399" class="small" fill="#565f89">repos</text><text x="190" y="399" text-anchor="end" class="val" fill="#7aa2f7">20</text><text x="202" y="399" class="tiny" fill="#565f89">public</text>
 <text x="48" y="425" class="small" fill="#565f89">stars</text><text x="190" y="425" text-anchor="end" class="val" fill="#e0af68">100</text><text x="202" y="425" class="tiny" fill="#565f89">earned</text>
 <text x="48" y="451" class="small" fill="#565f89">followers</text><text x="190" y="451" text-anchor="end" class="val" fill="#bb9af7">18</text><text x="202" y="451" class="tiny" fill="#565f89">followers</text>
-<text x="48" y="477" class="small" fill="#565f89">contribs</text><text x="190" y="477" text-anchor="end" class="val" fill="#9ece6a">475</text><text x="202" y="477" class="tiny" fill="#565f89">12 months</text>
+<text x="48" y="477" class="small" fill="#565f89">contribs</text><text x="190" y="477" text-anchor="end" class="val" fill="#9ece6a">478</text><text x="202" y="477" class="tiny" fill="#565f89">12 months</text>
 <text x="48" y="513" class="cmd" xml:space="preserve"><tspan fill="#565f89">$ </tspan><tspan fill="#a9b1d6">ls -lt ~/repos/</tspan></text>
 <text x="852" y="513" text-anchor="end" class="tiny" fill="#565f89">last 4 pushed</text>
 <line x1="64" y1="543" x2="64" y2="684" stroke="#3b4261" stroke-width="2"/>
@@ -63,7 +63,7 @@
 <text x="48" y="764" class="cmd" xml:space="preserve"><tspan fill="#565f89">$ </tspan><tspan fill="#a9b1d6">langs --weighted</tspan></text>
 <text x="852" y="764" text-anchor="end" class="tiny" fill="#565f89">contribution-weighted</text>
 <clipPath id="bar"><rect x="48" y="784" width="804" height="14" rx="4"/></clipPath>
-<g clip-path="url(#bar)"><rect x="48" y="784" width="441" height="14" fill="#7aa2f7"/><rect x="489" y="784" width="174" height="14" fill="#bb9af7"/><rect x="663" y="784" width="106" height="14" fill="#7dcfff"/><rect x="769" y="784" width="61" height="14" fill="#9ece6a"/><rect x="830" y="784" width="22" height="14" fill="#ff9e64"/></g>
+<g clip-path="url(#bar)"><rect x="48" y="784" width="440" height="14" fill="#7aa2f7"/><rect x="488" y="784" width="176" height="14" fill="#bb9af7"/><rect x="664" y="784" width="105" height="14" fill="#7dcfff"/><rect x="769" y="784" width="61" height="14" fill="#9ece6a"/><rect x="830" y="784" width="22" height="14" fill="#ff9e64"/></g>
 <rect x="48" y="814" width="9" height="9" rx="2" fill="#7aa2f7"/>
 <text x="64" y="823" class="small" font-weight="700" fill="#c0caf5">Python</text>
 <text x="156" y="823" class="small" fill="#565f89">55%</text>
