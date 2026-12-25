@@ -29,7 +29,7 @@
 <text x="48" y="335" class="out" xml:space="preserve"><tspan class="label" fill="#565f89">stack</tspan><tspan fill="#a9b1d6">  Arch · Fedora · Wayland · Noctalia · AUR · COPR</tspan></text>
 <text x="48" y="369" class="cmd" xml:space="preserve"><tspan fill="#565f89">$ </tspan><tspan fill="#a9b1d6">stats --summary</tspan></text>
 <text x="48" y="399" class="small" fill="#565f89">repos</text><text x="190" y="399" text-anchor="end" class="val" fill="#7aa2f7">20</text><text x="202" y="399" class="tiny" fill="#565f89">public</text>
-<text x="48" y="425" class="small" fill="#565f89">stars</text><text x="190" y="425" text-anchor="end" class="val" fill="#e0af68">100</text><text x="202" y="425" class="tiny" fill="#565f89">earned</text>
+<text x="48" y="425" class="small" fill="#565f89">stars</text><text x="190" y="425" text-anchor="end" class="val" fill="#e0af68">101</text><text x="202" y="425" class="tiny" fill="#565f89">earned</text>
 <text x="48" y="451" class="small" fill="#565f89">followers</text><text x="190" y="451" text-anchor="end" class="val" fill="#bb9af7">18</text><text x="202" y="451" class="tiny" fill="#565f89">followers</text>
 <text x="48" y="477" class="small" fill="#565f89">contribs</text><text x="190" y="477" text-anchor="end" class="val" fill="#9ece6a">491</text><text x="202" y="477" class="tiny" fill="#565f89">12 months</text>
 <text x="48" y="513" class="cmd" xml:space="preserve"><tspan fill="#565f89">$ </tspan><tspan fill="#a9b1d6">ls -lt ~/repos/</tspan></text>
